@@ -1,0 +1,12 @@
+stable-baselines3[extra]
+gymnasium
+yfinance
+pandas
+numpy
+ta
+matplotlib
+shimmy>=0.2.1
+
+# Zerodha Kite Connect (for live trading on NSE/BSE)
+kiteconnect
+flask
